@@ -1,6 +1,6 @@
 # Dark Factory Hackathon 2026 — `CODE PENTALIGHT`
 
-**Participant (Solo):** Tobie AMADOU (`@tag07`) — Founder, PENTALIGHTCODE (L1 Cybersecurity, IFRI, Benin)  
+**Participant (Solo):** Tobie AMADOU (`@tag07`) — Founder, PENTALIGHTCODE (Computer Security Undergraduate, graduating 2029, IFRI, Benin)  
 **Track:** `exposure`  
 **Completed Stage:** **`stage-1/`** (`commit 2d833f702765e44fec3359833253c7b7e5fcef7a`) — **`8/8` isolated harness checks passed (`claimed stage: 1`, `share: 1.0`)**
 
